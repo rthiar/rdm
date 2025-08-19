@@ -1,0 +1,33 @@
+
+:root{--bg:#0b1220;--card:#0f172a;--muted:#94a3b8;--text:#e5e7eb}
+[data-theme="light"]{--bg:#f8fafc;--card:#ffffff;--muted:#334155;--text:#0f172a}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial;background:var(--bg);color:var(--text);}
+header{position:sticky;top:0;z-index:10;background:linear-gradient(180deg,#0b1220,#0f172a);border-bottom:1px solid #1f2937}
+[data-theme="light"] header{background:linear-gradient(180deg,#f8fafc,#eef2ff);border-bottom:1px solid #e2e8f0}
+.wrap.brand{padding:1rem 1.2rem}
+h1{margin:0;font-size:1.2rem}
+nav{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.navlink,.btn{display:inline-block;padding:.5rem .75rem;border-radius:.6rem;border:1px solid #334155;background:#0b1220;color:#e5e7eb;text-decoration:none}
+[data-theme="light"] .navlink,[data-theme="light"] .btn{background:#fff;color:#0f172a;border-color:#e2e8f0}
+.navlink.active{background:linear-gradient(90deg,#22d3ee,#a78bfa);color:#fff;border-color:transparent}
+main{padding:1.2rem;max-width:1100px;margin:0 auto}
+.subtitle{color:var(--muted);margin:.4rem 0 1rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid #334155;border-radius:1rem;padding:1rem;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+[data-theme="light"] .card{border-color:#e2e8f0;box-shadow:0 10px 30px rgba(2,6,23,.08)}
+.month{display:flex;align-items:center;justify-content:space-between;margin-bottom:.5rem}
+.month h2{margin:0;font-size:1.05rem}
+.tag,.badge{font-size:.72rem;border:1px solid #334155;padding:.12rem .45rem;border-radius:.5rem;color:var(--muted)}
+.section{margin-top:.6rem;color:var(--muted);font-weight:600;font-size:.9rem}
+ul{margin:.4rem 0 .4rem 1rem}
+li{margin:.25rem 0}
+a{color:#7dd3fc}
+footer{padding:2rem 1.2rem;color:var(--muted);text-align:center}
+/* Roadmap collapsible details */
+.details{max-height:0;overflow:hidden;transition:max-height .3s ease,opacity .3s ease;opacity:.0}
+.details.open{max-height:1200px;opacity:1}
+/* Progress lightweight */
+.barwrap.small{height:8px;background:#0b1220;border:1px solid #334155;border-radius:999px;overflow:hidden;margin-top:.5rem}
+.barwrap.small .bar{height:100%;width:0;background:linear-gradient(90deg,#22d3ee,#a78bfa)}
+.rmchk{margin-right:.4rem;transform:translateY(1px)}
